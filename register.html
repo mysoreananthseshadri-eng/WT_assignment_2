@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GamerVerse Registration</title>
+<link rel="stylesheet" href="style.css">
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+<script src="script.js"></script>
+</head>
+<body>
+
+<div class="container">
+<h2>GamerVerse Sign Up</h2>
+<form id="registerForm" method="POST" action="register.php">
+    <label>Gamer Tag</label>
+    <input type="text" name="username" id="username" placeholder="Your gamer tag" required>
+
+    <label>Email</label>
+    <input type="email" name="email" placeholder="you@example.com" required>
+
+    <label>Password</label>
+    <input type="password" name="password" id="password" placeholder="Enter password" required>
+
+    <label>Confirm Password</label>
+    <input type="password" name="cpassword" id="cpassword" placeholder="Confirm password" required>
+
+    <label>Favorite Game Genre</label>
+    <select name="genre" required>
+        <option value="">Select</option>
+        <option>RPG</option>
+        <option>FPS</option>
+        <option>MOBA</option>
+        <option>Strategy</option>
+        <option>Adventure</option>
+    </select>
+
+    <label>Tagline / Short Bio</label>
+    <input type="text" name="bio" placeholder="Your catchphrase">
+
+    <button type="submit">Register</button>
+</form>
+<div class="message">
+Already have an account? <a href="login.html" style="color:#0ff;">Login</a>
+</div>
+</div>
+
+</body>
+</html>

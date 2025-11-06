@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GamerVerse Login</title>
+<link rel="stylesheet" href="style.css">
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+<script src="script.js"></script>
+</head>
+<body>
+
+<div class="container">
+<h2>GamerVerse Login</h2>
+<form id="loginForm" method="POST" action="login.php">
+    <label>Gamer Tag</label>
+    <input type="text" name="username" id="username" placeholder="Your gamer tag" required>
+
+    <label>Password</label>
+    <input type="password" name="password" id="password" placeholder="Enter password" required>
+
+    <button type="submit">Login</button>
+</form>
+<div class="message">
+New here? <a href="register.html" style="color:#0ff;">Register</a>
+</div>
+</div>
+
+</body>
+</html>
